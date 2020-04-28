@@ -2,12 +2,6 @@ ElectronicObserverExtended is distributed in 5 flavors.
 
 七四式電子観測儀（拡張版）同时分发五个版本。
 
-## 74eoe-net40
-
-This flavor works with .Net Framework 4.0. None of the known browser implementations works there, so the bundled EOBrowser is no-op. Only users that are not able to use .Net Framework 4.5 should use this, potentially with external browsers like (old) Chrome or Firefox.
-
-这个版本可以在 .Net Framework 4.0 下运行。所有已知的浏览器实现均无法使用，因此 EOBrowser 并不会启动。这个版本仅适合无法使用 .Net Framework 4.5 的环境。需要使用外部浏览器例如 Chrome 或 Firefox。
-
 ## 74eoe-cef(-full)
 
 These 2 flavors use Cef (Chromium) as EOBrowser implementation. This is maintained upstream and should be the most feature-complete and stable one.
@@ -19,6 +13,14 @@ These 2 flavors use Cef (Chromium) as EOBrowser implementation. This is maintain
 These 2 flavors use the [experimental EOBrowser implementation](https://github.com/CAWAS/GeckoBrowser) using GeckoFX (Firefox). This is still lack of many features. See known issues [here](https://github.com/CAWAS/GeckoBrowser/wiki/Known-Issues).
 
 这两个版本使用基于 GeckoFX (Firefox) 的 [实验性 EOBrowser 实现](https://github.com/CAWAS/GeckoBrowser)。它仍然缺少相当多功能。已知问题在 [这里](https://github.com/CAWAS/GeckoBrowser/wiki/Known-Issues)。
+
+## ~74eoe-net40~
+
+~This flavor works with .Net Framework 4.0. None of the known browser implementations works there, so the bundled EOBrowser is no-op. Only users that are not able to use .Net Framework 4.5 should use this, potentially with external browsers like (old) Chrome or Firefox.~
+
+~这个版本可以在 .Net Framework 4.0 下运行。所有已知的浏览器实现均无法使用，因此 EOBrowser 并不会启动。这个版本仅适合无法使用 .Net Framework 4.5 的环境。需要使用外部浏览器例如 Chrome 或 Firefox。~
+
+Deprecated, see https://github.com/CAWAS/ElectronicObserverExtended/issues/4.
 
 ## `-full` vs. non `-full`
 
